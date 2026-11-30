@@ -1,0 +1,193 @@
+# Topic index for EPPM 1.pdf (SAP Help Portal export, S/4HANA 2023, Project Management)
+p  4  Personalization and Adjustment of the User Interface
+p  5  Roles
+p  7  Phase
+p  7  Checklist
+p  7  Checklist Item
+p  7  Task
+p  9  Functions on the Start Page
+p  9  Opening a Project or Project Version
+p 10  Creating a Project Definition
+p 11  Copying of Projects
+p 13  Control plans
+p 13  Creating a Project Charter for a Project Definition
+p 13  Charter checkbox in Customizing for Project Management under
+p 14  Dashboard in Project Management
+p 18  Favorites List
+p 19  Adding Objects to the Favorites List
+p 19  Versions
+p 20  Project Management under
+p 21  Vacant Role Search
+p 22  Selection by Qualification
+p 22  Making User Settings
+p 25  Creation of a Project
+p 29  Task Hierarchies
+p 30  Creating Project Elements
+p 33  Including Elements from Templates or Projects
+p 33  Project Management
+p 35  Mass Data Entry
+p 42  Templates
+p 42  Creating a Project Template
+p 45  Work with Checklist References
+p 46  Structure Tree
+p 48  Creation of Data for the Project Definition
+p 48  Creating Basic Data for a Project Definition
+p 50  Dates and Work
+p 54  Creating Additional Data for a Project Definition
+p 56  Creation of Data for a Phase
+p 56  Creating Basic Data for a Phase
+p 62  Creating Additional Data for a Phase
+p 62  Creating Data for a Checklist
+p 63  Creating Basic Data for a Checklist
+p 64  Creating Additional Data for a Checklist
+p 65  Changeability
+p 65  Not modifiable
+p 66  Creation of Data for a Checklist Item
+p 66  Creating Basic Data for a Checklist Item
+p 72  Creating Additional Data for a Checklist Item
+p 73  Creating Basic Data for a Task
+p 79  Creating Additional Data for a Task
+p 80  Editing Project Structures
+p 81  Table View
+p 82  Search field
+p 82  Name
+p 83  Screen Modifiable Data
+p 83  Mandatory checkbox
+p 83  Working with the Table View
+p 84  Priority
+p 84  List View
+p 85  Graphical View
+p 94  Structure - Detail
+p 96  Structure - Table
+p 97  Structure - Graphic
+p 99  Setting the Filter
+p101  Saving the Filter
+p102  Printing an Object
+p104  Workflow
+p104  Alerts
+p108  Multilingual Capabilities
+p110  Recording Changes
+p111  Archived Objects
+p112  Notes
+p113  Editing a Project Element
+p114  Deletion of Objects
+p115  You have administration authorization for the approval
+p116  Moving Project Elements Up or Down
+p118  Using Drag and Drop
+p120  Simulation
+p122  Maintaining Relationships Between Tasks
+p124  Scheduling
+p126  Time Constraints
+p127  Latest possible
+p127  Releasing Project Elements
+p128  Confirming Checklist Items
+p130  Confirming Tasks
+p131  Time Recording Using the Cross-Application Time Sheet
+p132  Work
+p134  Completion of Subordinate Project Elements
+p134  Project Resource Planning
+p136  Staffing Overview: Dates
+p139  Staffing Overview: Distribution
+p141  Resource Overview: Dates
+p143  Candidate None None None None
+p144  Resource Overview: Distribution
+p145  Green:(Assigned Effort < Total Availability)
+p146  Resource Management Graphics
+p147  Confirmation Graphics
+p151  General Definition of a Role
+p152  Management under
+p153  Creating a Role
+p154  Copying Roles and Staffings
+p155  Sorting Roles
+p156  Distribution of Demand over Periods
+p156  Make General Settings for Distribution
+p157  Task Assignment
+p159  Assigning Tasks and Roles
+p161  Deleting a Task Assignment
+p162  Assignment of Roles to Tasks
+p163  Definition of Qualifications
+p164  Defining Qualifications
+p165  Deleting Qualifications
+p166  Staffing Process
+p166  3 Staffing Complete Project lead
+p168  Staffing Process - Status
+p169  Accepting Responsibility for Roles
+p170  Resource Search
+p171  4: Person According to User
+p171  Candidates
+p172  General Selection Criteria
+p173  Selection According to Organizational Structure
+p173  Selection According to Qualifications
+p175  Selection According to Availability
+p175  Resource Search Results
+p177  Suitability Percentage
+p179  Staffing of Roles with Resources
+p183  Staffing Actions
+p183  Storing Resources As Candidates
+p184  Notifying a Selected Resource by E-Mail
+p184  In the Resource Search in the Search Result group box
+p185  Staffing Roles with Resources
+p185  In the Search Result in the Resource Search
+p186  Creating Soft Bookings for Resources
+p187  Generic Interval Check
+p187  Creating a Soft Booking for a Resource
+p188  Workflow for Resource-Booking Statuses
+p189  Management of Scheduling/Resource Planning Conflicts
+p191  Replacing User or Resource
+p193  Multi-Project Management
+p193  Program
+p193  Working with Subprojects
+p194  Project Linkage Using Subprojects
+p195  Working with Mirrored Tasks
+p196  Project Linkage Using Mirrored Tasks
+p197  Working with Programs
+p201  Setting the Filter in the Multi-Project Monitor
+p203  Multi-Project Monitor Based on Java Plug-In Technology
+p205  Project Versions
+p206  Work with Versions
+p207  You defined input templates in Customizing for Project Management by choosing
+p207  Header checkbox in Customizing for Project Management under
+p208  Creation of Simulations and Snapshots
+p210  Creation of Snapshots in the Background
+p210  A snapshot already exists for the current project in the specified version
+p210  Reconciliation and Comparison of Versions
+p214  Milestone Trend Analysis
+p216  Object Links
+p218  Operative Object Links
+p220  Creating Object Links for a Project Element
+p222  Integration with Object Navigator
+p225  Integration with SAP Innovation Management
+p226  Management
+p227  Accounting Integration
+p232  Assignment of Cost/Revenue Rates
+p233  Derivation of Organizational Data
+p233  Profit center
+p234  Accounting
+p236  Preliminary Costing and Quotation Creation
+p240  Ad Hoc Cost Estimate for Project Management
+p241  Sales Pricing for Project Management
+p243  Controlling
+p244  Controlling Cockpit
+p245  Single-Object Controlling for Internal Orders
+p246  Authorization for creating and changing the cost collector (for RFC users)
+p248  Manual Creation of the Controlling Structure
+p250  Automatic Creation of the Controlling Structure
+p250  In Project Management, the system displays the external project ID on the
+p250  In Project Management, the system proposes the internal ID for the external ID on the
+p251  In Project Management, the system displays the external ID of the task on the
+p252  Documents
+p253  Assigning Documents and Creating Folders
+p254  Editing the Document or Folder
+p254  Display and change linked files
+p256  Using Document Templates
+p256  Content Versions
+p257  Tabular Document View
+p257  Integration with SAP Document Management
+p258  Working with Document Info Records
+p260  Integration with SAP Document Center
+p262  Integration with Portfolio Management
+p262  You have selected the Portf. Mgmt checkbox in Customizing for Project Management under
+p263  Integration with Risk Management
+p263  Project Status Reports
+p264  Creating Project Status Reports
+p265  Editing Project Status Reports

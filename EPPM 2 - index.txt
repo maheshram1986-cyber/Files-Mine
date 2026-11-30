@@ -1,0 +1,87 @@
+# Topic index for EPPM 2.pdf (SAP Help Portal export, S/4HANA 2023, Project Management)
+p  2  Evaluations
+p  2  Project Management
+p  4  Creating and Displaying Evaluations
+p  6  Exporting Evaluations
+p  6  Favorites
+p  7  Approving a Phase
+p  8  Creating an Approval
+p  9  Beginning an Approval
+p  9  Granting or Rejecting Individual Approvals
+p 10  Canceling an Approval
+p 11  Rejecting an Approval
+p 12  Granting an Approval
+p 13  Authorizations in Project Management
+p 17  Authorizations During Role or Resource Assignment
+p 17  BAdI: Authorizations in Resource Management
+p 21  Assigning Authorizations
+p 23  User Groups
+p 25  Superuser
+p 26  Status Management
+p 27  Status of the Project Definition
+p 28  Status of Phases
+p 30  Status of Templates
+p 31  Status of Tasks
+p 32  Customizing for Project Management under
+p 32  Status of Checklists
+p 33  Status of Checklist Items
+p 33  Status of Documents
+p 34  Status Information for Project Element
+p 35  My Projects
+p 36  My Projects - Active
+p 38  My Projects - As a Substitute
+p 40  My Projects - Upcoming Milestones
+p 43  My Projects - Critical
+p 45  My Projects - Planned
+p 47  Display Last Used Projects
+p 49  Monitor Project Progress
+p 50  My Checklist Items
+p 52  Checklist Item
+p 55  Task
+p 57  Confirm Project Task
+p 58  Key User Extensibility
+p 59  DPR_TS_CHCKLST_I_EXTENDED_ATTR
+p 60  Extensibility for Web Dynpro
+p 62  Export or Import of Project Data
+p 65  Export to Microsoft Project
+p 65  Microsoft Project
+p 66  Import from Microsoft Project
+p 67  Export to an XML file
+p 68  Export to Project Management
+p 69  Import from Project Management
+p 70  Export to Project System
+p 70  Import from Project System
+p 71  Activity milestone Task
+p 72  RemoteCube-Compatible No
+p 84  Field in Extraction
+p 85  DataSource Hierarchy 0DPR_PROJECT_HIER
+p 86  Fields in the Extraction
+p 87  DataSource Texts 0DPR_PART_ROLE_TEXT
+p 92  DataSource Texts 0DPR_RATE_TEXT
+p130  DataSource Transactional Data 0DPR_RESOURCE_TASK_LINK
+p142  Data Archiving in SAP Portfolio and Project Management
+p143  Archiving Portfolio Management Data
+p144  Archiving Buckets with RPM_BUCKET
+p146  Defining Write Variant for RPM_BUCKET
+p147  Displaying Buckets Archived with RPM_BUCKET
+p148  Archiving Collections with RPM_COLL
+p149  Defining Write Variant for RPM_COLL
+p150  Displaying Collections Archived with RPM_COLL
+p151  Archiving Initiatives with RPM_INIT
+p153  Defining Write Variant for RPM_INIT
+p154  Displaying Initiatives Archived with RPM_INIT
+p155  Archiving Items with RPM_ITEM
+p157  Defining Write Variant for RPM_ITEM
+p158  Displaying Items Archived with RPM_ITEM
+p159  Archiving Portfolio with RPM_PORT
+p161  Defining Write Variant for RPM_PORT
+p162  Displaying Portfolios Archived with RPM_PORT
+p162  Archiving Reviews with RPM_REVW
+p164  Defining Write Variant for RPM_REVW
+p165  Displaying Reviews Archived with RPM_REVW
+p166  Archiving Project Management Data
+p166  Archiving Documents with CDOCS_CONT
+p167  Data Destruction
+p168  Defining Write Variant for CDOCS_CONT
+p170  Defining Write Variant for CPROJECTS
+p171  PPM PORTFOLIO AND PROJECT MANAGEMENT Employee
